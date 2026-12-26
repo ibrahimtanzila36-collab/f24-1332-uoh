@@ -1,22 +1,35 @@
 # Lab 02: Team To-Do App
 
-A small to-do list app for practising Git collaboration.
+A small Python to-do list app, built to practise Git collaboration: issues, branches, pull requests, code review and merge conflicts.
 
-Language: Python 3.8 or newer. No external packages.
+## Requirements
+Python 3.8 or newer. No external packages.
 
-## Setup and run
-    git clone <repository-url>
-    cd <repository-folder>
-    python app.py
+## Run
+```bash
+git clone https://github.com/YOUR-USERNAME/lab02-todo.git
+cd lab02-todo
+python app.py
+```
 
 ## Test
-    python -m unittest -v
+```bash
+python -m unittest -v
+```
 
-## Functions
-- add_task: adds a task and rejects empty titles
-- remove_task: removes a task by its number
-- count_tasks: returns the number of tasks
-- format_tasks: shows tasks as a numbered list
+## Features
+| Function | What it does |
+| --- | --- |
+| `add_task` | Adds a task and rejects empty titles |
+| `remove_task` | Removes a task by its number |
+| `count_tasks` | Returns the number of tasks |
+| `format_tasks` | Shows tasks as a numbered list |
 
-## Team rule
-No merge into main without a review by the other student and passing tests.
+## Workflow
+1. Create an issue and add it to the board.
+2. Work on a short-lived branch.
+3. Open a pull request linked to the issue.
+4. Get a review from the other student.
+5. Merge only after review and passing tests.
+
+## Team
